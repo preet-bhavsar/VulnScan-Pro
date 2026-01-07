@@ -15,7 +15,13 @@ It provides a simple web interface to perform port scans, host reachability chec
 
 The tool enforces **administrator privilege detection** to ensure accurate and complete scan results, preventing misuse or misleading outputs when insufficient permissions are available.
 
+To run the tool, open PowerShell as Administrator and then execute the application.
+
+Ensure Nmap is installed in the same directory where the tool is located.
+
 This project is intended for **educational purposes**, **authorized security testing**, and **local lab environments**.
+
+Important: Before running the tool, update the NMAP_PATH variable in port.py (line 21) to point to your Nmap installation.
 
 ---
 
@@ -47,12 +53,13 @@ This project is intended for **educational purposes**, **authorized security tes
 
 Ensure the following are installed:
 
-- **Python 3.10 or 3.11** (Python 3.14 is not supported)
+- **Python 
 - **Nmap** (added to system PATH)
-- **Windows 10 or 11**
+- Streamlit
 - Administrator access
 
 Verify installations:
 ```powershell
 python --version
 nmap --version
+
